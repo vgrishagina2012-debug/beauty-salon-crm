@@ -10,7 +10,7 @@
 
 1. Клонируйте репозиторий и перейдите в папку проекта:
    ```bash
-   git clone https://github.com
+  git clone https://github.com/vgrishagina2012-debug/beauty-salon-crm.git
    cd beauty-salon-crm
    ```
 
